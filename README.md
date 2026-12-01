@@ -12,11 +12,10 @@ The project uses the Milan subset of the Telecom Italia Big Data Challenge datas
 1. Data preparation and quality checks
 2. Exploratory data analysis
 3. Temporal feature engineering
-4. Candidate forecasting models
+4. Comparison of  forecasting models
 5. Forecast evaluation and comparison
 6. Capacity-risk detection
-7. Explainability, where suitable
-8. Visualisation and dashboard development
+7. Visualisation and dashboard development
 
 ## Project Status
 Initial setup and data inspection.
