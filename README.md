@@ -133,5 +133,5 @@ Run the notebooks in order. The "Original name" column maps to the file and fold
 - **Forecasts beyond 1 January 2014 cannot be checked**, because the dataset ends there. Public holidays such as Epiphany are not modelled.
 - **Scope.** Results cover cells with complete hourly data ("perfect" cells), which favours consistently active cells over very quiet ones. Unseen cells are cells not used for training; they still use their own recent history as input.
 - **Inputs near data gaps are approximate.** The day after each gap day (and the same weekday one week later) uses filled values for some lag features.
-- **No statistical baseline.** ETS/MSTL per cell was not run.
+
  
